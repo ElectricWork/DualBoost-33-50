@@ -124,5 +124,5 @@ J3(1×3ピンヘッダ)をブレッドボードに挿すと、基板が縦に立
 
 ## ライセンス
 
-© 2026 HirokiUmatani All Rights Reserved.
+© 2026 ElectricWork All Rights Reserved.
 本リポジトリの回路図・説明書・画像の無断転載、再配布はご遠慮ください。
